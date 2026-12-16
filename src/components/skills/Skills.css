@@ -1,0 +1,30 @@
+#experticia {
+  display: block;
+  padding: 60px 30px;
+  color: white;
+  text-align: center;
+}
+
+#experticia h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tarjeta {
+  width: 140px;
+  padding: 25px 10px;
+  border: 2px solid #a855f7;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.tarjeta:hover {
+  background-color: #a855f7;
+}

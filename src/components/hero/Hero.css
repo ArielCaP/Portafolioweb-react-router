@@ -1,0 +1,55 @@
+section{
+    color: white;
+    padding: 45px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+section h1{
+    font-size: 40px;
+}
+.nombre{
+    color: #4d0d89;
+}
+section h3{
+    color: #A855F7;
+}
+.botones{
+    display: flex;
+    gap: 12px;
+}
+.botones a{
+    padding: 10px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+}
+.relleno{
+    background-color: #A855F7;
+}
+.borde{
+    border: 2px solid #A855F7;
+}
+section img{
+    width: 450px;
+}
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  section h1 {
+    font-size: 30px;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+
+  section img {
+    width: 80%;
+    max-width: 300px;
+    margin-top: 30px;
+  }
+}
