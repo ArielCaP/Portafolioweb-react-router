@@ -1,13 +1,18 @@
-import Navbar from "./components/navbar/Navbar.jsx"
-import Hero from "./components/hero/Hero.jsx"
-import Skills from "./components/skills/Skills.jsx"
+
+import {Routes, Route } from "react-router"
+import Login from "./pages/Login.jsx"
+import Registrar from "./pages/Registro.jsx"
+import Dashboard from "./pages/Dashboard.jsx"
+import Inicio from "./pages/Inicio.jsx"
 function App() {
   return (
-    <>
-      <Navbar/>
-      <Hero/>
-      <Skills/>
-    </>
+      <Routes>
+        <Route path="/" element={<Inicio />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/registrar" element={<Registrar />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    
   )
 }
 

@@ -1,0 +1,44 @@
+h1 {
+  text-align: center;
+  color: white;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #2a1a5e;
+  color: white;
+}
+
+.login input {
+  padding: 10px;
+  border: 1px solid #a855f7;
+  border-radius: 6px;
+}
+
+.login button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #a855f7;
+  color: white;
+  cursor: pointer;
+}
+
+.regresar {
+  display: block;
+  text-align: center;
+  color: #a855f7;
+}
+.link{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: #a855f7;
+}
